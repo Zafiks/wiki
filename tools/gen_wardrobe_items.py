@@ -28,7 +28,8 @@ def slot_label(item):
     slot = item["slot"]
     if slot == "HAND":
         return "Для рук: " + ", ".join(TARGETS.get(target, target.lower().replace("_", " ")) for target in item.get("targets", []))
-    return {"HAT": "Шапка — на шлем", "BACK": "На спину / на нагрудник", "ARMOR": "Доспехи комплекта — на всю броню"}.get(slot, slot)
+    return {"HAT": "Шапка — на шлем", "BACK": "На спину / на нагрудник", "ARMOR": "Доспехи комплекта — на всю броню",
+            "ELYTRA": "Элитры — скин на элитры"}.get(slot, slot)
 
 
 def generate(catalogue, cosmetics, rarity, out_md):

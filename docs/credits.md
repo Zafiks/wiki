@@ -39,6 +39,50 @@
 | [Wearable Backpacks (copygirl)](https://github.com/copygirl/WearableBackpacks) | copygirl | MIT | Классический рюкзак |
 | [Wet Backpacks (Backpacked addon)](https://modrinth.com/mod/wet-backapacks) | LeanStath | CC0-1.0 + LGPL-2.1-or-later | Меч за спиной, Рюкзак-компьютер |
 
+## Скины элитр
+
+Текстуры крыльев взяты из бесплатных ресурс-паков Modrinth. Мы переложили их в ресурс-пак сервера, крупные
+уменьшили, светящиеся слои OptiFine наложили на основу, а значки, которых не было, перекрасили из ванильного
+значка элитр. Названия — наши. Список и лицензии — `assets/vcore/credits/elytra.txt` и `credits/licenses/elytra-*`.
+
+| Откуда | Автор | Лицензия | Вещи |
+|---|---|---|---|
+| [Cherry Pink Netherite and Elytra](https://modrinth.com/resourcepack/cherry-pink-netherite-and-elytra) | valentina | MIT | Крылья сакуры |
+| [Elytra (Allay)](https://modrinth.com/resourcepack/vanilla-collective-allay-elytra) | Verday (Vanilla Collective) | MIT | Крылья тихони |
+| [Elytra (Black)](https://modrinth.com/resourcepack/vanilla-collective-black-elytra) | Verday (Vanilla Collective) | MIT | Чёрные элитры |
+| [Elytra (Blue)](https://modrinth.com/resourcepack/vanilla-collective-blue-elytra) | Verday (Vanilla Collective) | MIT | Синие элитры |
+| [Elytra (Cyan)](https://modrinth.com/resourcepack/vanilla-collective-cyan-elytra) | Verday (Vanilla Collective) | MIT | Бирюзовые элитры |
+| [Elytra (Ender Dragon)](https://modrinth.com/resourcepack/vanilla-collective-ender-dragon-elytra) | Verday (Vanilla Collective) | MIT | Крылья Эндер-дракона |
+| [Elytra (Gray)](https://modrinth.com/resourcepack/vanilla-collective-gray-elytra) | Verday (Vanilla Collective) | MIT | Серые элитры |
+| [Elytra (Green Dragon)](https://modrinth.com/resourcepack/vanilla-collective-green-dragon-elytra) | Verday (Vanilla Collective) | MIT | Крылья лесного дракона |
+| [Elytra (Green)](https://modrinth.com/resourcepack/vanilla-collective-green-elytra) | Verday (Vanilla Collective) | MIT | Зелёные элитры |
+| [Elytra (Light Blue)](https://modrinth.com/resourcepack/vanilla-collective-light-blue-elytra) | Verday (Vanilla Collective) | MIT | Голубые элитры |
+| [Elytra (Lime)](https://modrinth.com/resourcepack/vanilla-collective-lime-elytra) | Verday (Vanilla Collective) | MIT | Лаймовые элитры |
+| [Elytra (Orange)](https://modrinth.com/resourcepack/vanilla-collective-orange-elytra) | Verday (Vanilla Collective) | MIT | Оранжевые элитры |
+| [Elytra (Phantom)](https://modrinth.com/resourcepack/vanilla-collective-phantom-elytra) | Verday (Vanilla Collective) | MIT | Крылья фантома |
+| [Elytra (Pink)](https://modrinth.com/resourcepack/vanilla-collective-pink-elytra) | Verday (Vanilla Collective) | MIT | Розовые элитры |
+| [Elytra (Purple)](https://modrinth.com/resourcepack/vanilla-collective-purple-elytra) | Verday (Vanilla Collective) | MIT | Фиолетовые элитры |
+| [Elytra (Red Dragon)](https://modrinth.com/resourcepack/vanilla-collective-red-dragon-elytra) | Verday (Vanilla Collective) | MIT | Крылья огненного дракона |
+| [Elytra (Red)](https://modrinth.com/resourcepack/vanilla-collective-red-elytra) | Verday (Vanilla Collective) | MIT | Красные элитры |
+| [Elytra (Vex)](https://modrinth.com/resourcepack/vanilla-collective-vex-elytra) | Verday (Vanilla Collective) | MIT | Крылья вредины |
+| [Elytra (White)](https://modrinth.com/resourcepack/vanilla-collective-white-elytra) | Verday (Vanilla Collective) | MIT | Белые элитры |
+| [Elytra (Yellow)](https://modrinth.com/resourcepack/vanilla-collective-yellow-elytra) | Verday (Vanilla Collective) | MIT | Жёлтые элитры |
+| [elytra from heaven](https://modrinth.com/resourcepack/elytra-from-heaven) | erez43 | MIT | Ангельские крылья |
+| [Elytra to Crow Wings](https://modrinth.com/resourcepack/elytra-to-crow-wings) | ATOMICtheCrow | CC-BY-4.0 | Вороньи крылья |
+| [Elytra to Hooded Crow Wings](https://modrinth.com/resourcepack/elytra-to-hooded-crow-wings) | ATOMICtheCrow | CC-BY-4.0 | Крылья серой вороны |
+| [Elytra Tri](https://modrinth.com/resourcepack/elytra-tri) | Inasai | MIT | Бирюза с золотом |
+| [Ender Elytra](https://modrinth.com/resourcepack/ender-elytra) | Orenxo | MIT | Крылья эндермена |
+| [Mythic Wings (Resourcepack)](https://modrinth.com/resourcepack/mythic-wings-resourcepack) | DarkCode404 | MIT | Аметистовые перья, Багровый планер, Зелёный пилот, Крылья Дедала, Крылья Икара, Крылья Края, Крылья зари, Крылья ночной птицы, Крылья пилота, Крылья феникса, Серебряные перья, Сиреневые перья, Хрустальные крылья |
+| [Netherite Elytra](https://modrinth.com/resourcepack/netherite-elytra-wings) | Biscuits | Apache-2.0 | Незеритовые крылья |
+| [Pig Elytra](https://modrinth.com/resourcepack/pig-elytra) | _memph1s_ | Apache-2.0 | Поросячьи крылья |
+| [Prismatic Wings Resource Pack](https://modrinth.com/resourcepack/prismatic-wings-resource-pack) | Northcoast | CC0-1.0 | Горизонт, Предельная скорость, Созвездие |
+| [Renameable Items](https://modrinth.com/resourcepack/renameable-items) | XXLYoshi67 | MIT | Элитры с алмазной отделкой, Элитры с аметистовой отделкой, Элитры с железной отделкой, Элитры с золотой отделкой, Элитры с изумрудной отделкой, Элитры с кварцевой отделкой, Элитры с лазуритовой отделкой, Элитры с медной отделкой, Элитры с незеритовой отделкой, Элитры с редстоуновой отделкой, Элитры со смоляной отделкой |
+| [RoboWings](https://modrinth.com/resourcepack/robowings) | Sea_Kerman | MIT | Робо-крылья |
+| [Smoothee's Elytra Dragon](https://modrinth.com/resourcepack/smoothees-elytra-dragon) | Smootheez | MIT | Алые драконьи крылья, Белые драконьи крылья, Бурые драконьи крылья, Голубые драконьи крылья, Зелёные драконьи крылья, Золотистые драконьи крылья, Оранжевые драконьи крылья, Розовые драконьи крылья, Синие драконьи крылья, Фиолетовые драконьи крылья |
+| [snowy elytras](https://modrinth.com/resourcepack/snowy-elytras) | jedeneur | MIT | Снежные крылья |
+| [SparklyWings Elytra Texturepack](https://modrinth.com/resourcepack/sprarklywings-elytra-texturepack) | 4l3xxW1nt3rs_ | MIT | Звёздные крылья |
+| [TaTe's Custom Armors and Elytras](https://modrinth.com/resourcepack/tates-custom-armors-and-elytras) | AverageTaTeMan | MIT | Арбузные крылья, Крылья ветра, Крылья пламени душ, Крылья попугая, Крылья-мишень, Куриные крылья, Ледяные крылья, Огненные крылья, Паучьи крылья, Портал Края, Портал Незера, Тыквенные крылья, Цветущие крылья, Щупальца осьминога |
+
 ## Готовка
 
 Модели, текстуры и звуки [походного котелка и блюд](cooking.md) — **Little Room**

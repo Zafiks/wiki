@@ -6,7 +6,7 @@ hide:
 
 # Все вещи гардероба
 
-В гардеробе **482 вещей**. Ниже — все наборы, внешний вид, подходящие предметы и редкость.
+В гардеробе **563 вещей**. Ниже — все наборы, внешний вид, подходящие предметы и редкость.
 
 Как надеть и получить вещи — на странице [«Гардероб»](wardrobe.md).
 
@@ -795,19 +795,19 @@ hide:
 
 | Вид | Название | Куда надевается | Редкость |
 |---|---|---|---|
-| ![Рюкзак лесного разведчика](assets/items/3bf91f6c2f81.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак лесного разведчика <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак-паучок с фонарём](assets/items/7170b6f9fd9f.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-паучок с фонарём <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак часовщика](assets/items/19c4ba2aa096.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак часовщика <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак-жёлудь](assets/items/e1ed3fc74ffd.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-жёлудь <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак алхимика](assets/items/7b6cbfcb99bb.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак алхимика <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак изобретателя](assets/items/4b208e514454.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак изобретателя <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак искателя сокровищ](assets/items/2578fd32f2ce.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак искателя сокровищ <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
-| ![Кожаный походный ранец](assets/items/d645d9cb5920.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кожаный походный ранец <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак-бочонок](assets/items/ee019e7400b7.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-бочонок <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак-нетопырь](assets/items/0939a249c64c.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-нетопырь <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
-| ![Каркасный рюкзак](assets/items/1e730cc9b442.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Каркасный рюкзак <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак мага-путешественника](assets/items/9456aafbdb9d.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак мага-путешественника <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак-колесо](assets/items/f0e15ade6a25.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-колесо <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак лесного разведчика](assets/items/1d35a0d80086.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак лесного разведчика <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак-паучок с фонарём](assets/items/394a210cf628.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-паучок с фонарём <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак часовщика](assets/items/c616e9dcec9a.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак часовщика <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак-жёлудь](assets/items/43393ecc36f2.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-жёлудь <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак алхимика](assets/items/03058487b5bc.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак алхимика <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак изобретателя](assets/items/90a59f219329.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак изобретателя <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак искателя сокровищ](assets/items/2d9fcceaecbc.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак искателя сокровищ <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Кожаный походный ранец](assets/items/0647420c72bc.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кожаный походный ранец <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак-бочонок](assets/items/e03e2acd6197.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-бочонок <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак-нетопырь](assets/items/c0265cd8ee98.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-нетопырь <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Каркасный рюкзак](assets/items/d7c669f94d5c.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Каркасный рюкзак <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак мага-путешественника](assets/items/362a4819c467.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак мага-путешественника <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак-колесо](assets/items/4ac5d326b0b7.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-колесо <span class="nw-item-set">Рюкзаки странника</span> | На спину / на нагрудник | Эпическая |
 
 </div>
 
@@ -868,9 +868,9 @@ hide:
 | ![Шляпа кракена-фокусника](assets/items/894b073f31e4.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Шляпа кракена-фокусника <span class="nw-item-set">Кракен</span> | Шапка — на шлем | Редкая |
 | ![Чудище кораллового рифа](assets/items/7365e059cf57.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Чудище кораллового рифа <span class="nw-item-set">Кракен</span> | Шапка — на шлем | Редкая |
 | ![Древнее чудище](assets/items/c358f37d8273.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Древнее чудище <span class="nw-item-set">Кракен</span> | Шапка — на шлем | Редкая |
-| ![Рюкзак кораллового чудища](assets/items/28947412cbae.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак кораллового чудища <span class="nw-item-set">Кракен</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак кракена-фокусника](assets/items/57724185b746.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак кракена-фокусника <span class="nw-item-set">Кракен</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак древнего чудища](assets/items/44b0daff4bcf.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак древнего чудища <span class="nw-item-set">Кракен</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак кораллового чудища](assets/items/54722c36ac44.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак кораллового чудища <span class="nw-item-set">Кракен</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак кракена-фокусника](assets/items/f9e0dbce8acc.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак кракена-фокусника <span class="nw-item-set">Кракен</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак древнего чудища](assets/items/4bdb1ec2423f.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак древнего чудища <span class="nw-item-set">Кракен</span> | На спину / на нагрудник | Эпическая |
 | ![Трезубец кракена](assets/items/ab4d36a1fc25.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Трезубец кракена <span class="nw-item-set">Кракен</span> | Для рук: трезубец, меч | Обычная |
 | ![Шарик-глаз кракена](assets/items/318883b83772.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Шарик-глаз кракена <span class="nw-item-set">Кракен</span> | На спину / на нагрудник | Эпическая |
 | ![Посох древнего чудища](assets/items/29efe4d9a308.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Посох древнего чудища <span class="nw-item-set">Кракен</span> | Для рук: меч, трезубец | Обычная |
@@ -886,9 +886,9 @@ hide:
 | ![Шлем-аркада](assets/items/ced9c704b178.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Шлем-аркада <span class="nw-item-set">Ретро-аркада</span> | Шапка — на шлем | Редкая |
 | ![Кепка «Супер»](assets/items/56fd1febe717.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кепка «Супер» <span class="nw-item-set">Ретро-аркада</span> | Шапка — на шлем | Редкая |
 | ![Шлем робота](assets/items/63d03c82cb6c.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Шлем робота <span class="nw-item-set">Ретро-аркада</span> | Шапка — на шлем | Редкая |
-| ![Рюкзак-призрак](assets/items/c3e878b9594e.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-призрак <span class="nw-item-set">Ретро-аркада</span> | На спину / на нагрудник | Эпическая |
-| ![Панцирь с шипами](assets/items/440c3afb85ca.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Панцирь с шипами <span class="nw-item-set">Ретро-аркада</span> | На спину / на нагрудник | Эпическая |
-| ![Рюкзак-робот](assets/items/b92a18083745.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-робот <span class="nw-item-set">Ретро-аркада</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак-призрак](assets/items/d8ee6f72ed92.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-призрак <span class="nw-item-set">Ретро-аркада</span> | На спину / на нагрудник | Эпическая |
+| ![Панцирь с шипами](assets/items/01f078c3f2a8.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Панцирь с шипами <span class="nw-item-set">Ретро-аркада</span> | На спину / на нагрудник | Эпическая |
+| ![Рюкзак-робот](assets/items/0018087d477d.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рюкзак-робот <span class="nw-item-set">Ретро-аркада</span> | На спину / на нагрудник | Эпическая |
 
 </div>
 
@@ -902,10 +902,10 @@ hide:
 | ![Шляпа ночной ведьмы](assets/items/ccaae5bc7441.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Шляпа ночной ведьмы <span class="nw-item-set">Ведьмы</span> | Шапка — на шлем | Редкая |
 | ![Звёздная шляпа ведьмы](assets/items/8a0592633b3e.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Звёздная шляпа ведьмы <span class="nw-item-set">Ведьмы</span> | Шапка — на шлем | Редкая |
 | ![Шляпа сладкой чародейки](assets/items/d6f3f7a58a0e.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Шляпа сладкой чародейки <span class="nw-item-set">Ведьмы</span> | Шапка — на шлем | Редкая |
-| ![Метла призрачной ведьмы](assets/items/36bc0cac3b6a.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Метла призрачной ведьмы <span class="nw-item-set">Ведьмы</span> | Для рук: меч, трезубец | Обычная |
-| ![Метла ночной ведьмы](assets/items/93e90d18a5e8.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Метла ночной ведьмы <span class="nw-item-set">Ведьмы</span> | Для рук: меч, трезубец | Обычная |
-| ![Звёздная метла](assets/items/3afa90b73866.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Звёздная метла <span class="nw-item-set">Ведьмы</span> | Для рук: меч, трезубец | Обычная |
-| ![Метла сладкой чародейки](assets/items/81abad730393.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Метла сладкой чародейки <span class="nw-item-set">Ведьмы</span> | Для рук: меч, трезубец | Обычная |
+| ![Метла призрачной ведьмы](assets/items/a106d4e093ad.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Метла призрачной ведьмы <span class="nw-item-set">Ведьмы</span> | Для рук: меч, трезубец | Обычная |
+| ![Метла ночной ведьмы](assets/items/42240a8325c6.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Метла ночной ведьмы <span class="nw-item-set">Ведьмы</span> | Для рук: меч, трезубец | Обычная |
+| ![Звёздная метла](assets/items/5433bc3ecf9d.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Звёздная метла <span class="nw-item-set">Ведьмы</span> | Для рук: меч, трезубец | Обычная |
+| ![Метла сладкой чародейки](assets/items/4bcb590c3068.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Метла сладкой чародейки <span class="nw-item-set">Ведьмы</span> | Для рук: меч, трезубец | Обычная |
 
 </div>
 
@@ -1026,5 +1026,158 @@ hide:
 | ![Рыцарский щит](assets/items/5d4878775426.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рыцарский щит <span class="nw-item-set">Средневековое оружие</span> | Для рук: щит | Обычная |
 | ![Длинный лук](assets/items/eb9218bf8373.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Длинный лук <span class="nw-item-set">Средневековое оружие</span> | Для рук: лук | Обычная |
 | ![Тяжёлый арбалет](assets/items/ba2bf122c3ec.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Тяжёлый арбалет <span class="nw-item-set">Средневековое оружие</span> | Для рук: арбалет | Обычная |
+
+</div>
+
+## Цветные элитры
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Чёрные элитры](assets/items/8eee3752f19e.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Чёрные элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+| ![Белые элитры](assets/items/9b561250200f.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Белые элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+| ![Серые элитры](assets/items/d4e2c2e1736d.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Серые элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+| ![Красные элитры](assets/items/55605a097467.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Красные элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+| ![Оранжевые элитры](assets/items/6f7bed55c415.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Оранжевые элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+| ![Жёлтые элитры](assets/items/5b21af18df65.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Жёлтые элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+| ![Лаймовые элитры](assets/items/581aeb02f5d6.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Лаймовые элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+| ![Зелёные элитры](assets/items/16e14c286486.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Зелёные элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+| ![Бирюзовые элитры](assets/items/87278b9804f3.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Бирюзовые элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+| ![Голубые элитры](assets/items/701532cf99c0.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Голубые элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+| ![Синие элитры](assets/items/80bd494c94ca.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Синие элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+| ![Фиолетовые элитры](assets/items/f44877926901.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Фиолетовые элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+| ![Розовые элитры](assets/items/8352eb74a744.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Розовые элитры <span class="nw-item-set">Цветные элитры</span> | Элитры — скин на элитры | Обычная |
+
+</div>
+
+## Крылья существ
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Крылья тихони](assets/items/a82c70bcd8bb.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья тихони <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
+| ![Крылья вредины](assets/items/05667c1c5c56.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья вредины <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
+| ![Крылья фантома](assets/items/181359e3b525.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья фантома <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
+| ![Куриные крылья](assets/items/ef59f4fd5b8a.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Куриные крылья <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
+| ![Щупальца осьминога](assets/items/54b6d16cda55.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Щупальца осьминога <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
+| ![Крылья попугая](assets/items/1c04a56e8ab5.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья попугая <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
+| ![Паучьи крылья](assets/items/9dc329e3c2c4.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Паучьи крылья <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
+| ![Крылья эндермена](assets/items/e44254033de6.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья эндермена <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
+| ![Вороньи крылья](assets/items/57552974d5d1.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Вороньи крылья <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Эпическая |
+| ![Крылья серой вороны](assets/items/60cd4f5384ff.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья серой вороны <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Эпическая |
+| ![Поросячьи крылья](assets/items/cd555676116a.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Поросячьи крылья <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
+
+</div>
+
+## Драконьи крылья
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Крылья Эндер-дракона](assets/items/de1dd237aad4.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья Эндер-дракона <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Крылья огненного дракона](assets/items/387da76104cd.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья огненного дракона <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Крылья лесного дракона](assets/items/2b72a5331031.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья лесного дракона <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Синие драконьи крылья](assets/items/b0f457338b9d.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Синие драконьи крылья <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Бурые драконьи крылья](assets/items/ac25c485ea3a.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Бурые драконьи крылья <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Голубые драконьи крылья](assets/items/b32a6d098e7c.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Голубые драконьи крылья <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Зелёные драконьи крылья](assets/items/ceb909b19db5.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Зелёные драконьи крылья <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Оранжевые драконьи крылья](assets/items/a02aae9b1c18.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Оранжевые драконьи крылья <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Розовые драконьи крылья](assets/items/401986da6816.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Розовые драконьи крылья <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Фиолетовые драконьи крылья](assets/items/0a287a619a16.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Фиолетовые драконьи крылья <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Алые драконьи крылья](assets/items/3cf129dcc10e.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Алые драконьи крылья <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Белые драконьи крылья](assets/items/3ae64806bb52.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Белые драконьи крылья <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Золотистые драконьи крылья](assets/items/1eec56b05c00.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Золотистые драконьи крылья <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+
+</div>
+
+## Перья и легенды
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Крылья зари](assets/items/236a342aee79.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья зари <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Редкая |
+| ![Аметистовые перья](assets/items/754eb5075c4a.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Аметистовые перья <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Редкая |
+| ![Хрустальные крылья](assets/items/f64cacbaca9c.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Хрустальные крылья <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Эпическая |
+| ![Сиреневые перья](assets/items/66f2abfb59e5.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Сиреневые перья <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Редкая |
+| ![Крылья феникса](assets/items/99c91d44c5e8.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья феникса <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Легендарная |
+| ![Серебряные перья](assets/items/20058e50971b.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Серебряные перья <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Эпическая |
+| ![Багровый планер](assets/items/e4148873e29e.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Багровый планер <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Эпическая |
+| ![Крылья ночной птицы](assets/items/0d8945fb61f2.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья ночной птицы <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Редкая |
+| ![Крылья пилота](assets/items/9d278f78ce14.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья пилота <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Редкая |
+| ![Зелёный пилот](assets/items/3c8400d61ff5.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Зелёный пилот <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Редкая |
+| ![Крылья Дедала](assets/items/b46e9f474256.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья Дедала <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Эпическая |
+| ![Крылья Края](assets/items/9bbf7a8c9401.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья Края <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Легендарная |
+| ![Крылья Икара](assets/items/497cb5d6be99.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья Икара <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Эпическая |
+| ![Ангельские крылья](assets/items/37f155c5bb73.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Ангельские крылья <span class="nw-item-set">Перья и легенды</span> | Элитры — скин на элитры | Эпическая |
+
+</div>
+
+## Стихии
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Портал Края](assets/items/b02a4a6230ec.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Портал Края <span class="nw-item-set">Стихии</span> | Элитры — скин на элитры | Эпическая |
+| ![Огненные крылья](assets/items/c2baee3b89cc.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Огненные крылья <span class="nw-item-set">Стихии</span> | Элитры — скин на элитры | Редкая |
+| ![Ледяные крылья](assets/items/0a821808c856.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Ледяные крылья <span class="nw-item-set">Стихии</span> | Элитры — скин на элитры | Редкая |
+| ![Цветущие крылья](assets/items/4257e9245da4.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Цветущие крылья <span class="nw-item-set">Стихии</span> | Элитры — скин на элитры | Редкая |
+| ![Портал Незера](assets/items/fe7a95881acf.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Портал Незера <span class="nw-item-set">Стихии</span> | Элитры — скин на элитры | Эпическая |
+| ![Крылья пламени душ](assets/items/ac06efb7ce27.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья пламени душ <span class="nw-item-set">Стихии</span> | Элитры — скин на элитры | Эпическая |
+| ![Крылья ветра](assets/items/eba231a338dd.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья ветра <span class="nw-item-set">Стихии</span> | Элитры — скин на элитры | Редкая |
+
+</div>
+
+## Необычные элитры
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Арбузные крылья](assets/items/f65b2969bae4.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Арбузные крылья <span class="nw-item-set">Необычные элитры</span> | Элитры — скин на элитры | Редкая |
+| ![Тыквенные крылья](assets/items/41f7072da29d.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Тыквенные крылья <span class="nw-item-set">Необычные элитры</span> | Элитры — скин на элитры | Редкая |
+| ![Крылья-мишень](assets/items/640b3ca60c20.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья-мишень <span class="nw-item-set">Необычные элитры</span> | Элитры — скин на элитры | Редкая |
+| ![Крылья сакуры](assets/items/26e46d0809aa.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья сакуры <span class="nw-item-set">Необычные элитры</span> | Элитры — скин на элитры | Редкая |
+| ![Бирюза с золотом](assets/items/2dc9a5b55499.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Бирюза с золотом <span class="nw-item-set">Необычные элитры</span> | Элитры — скин на элитры | Редкая |
+| ![Незеритовые крылья](assets/items/7f6ae0d3cf2d.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Незеритовые крылья <span class="nw-item-set">Необычные элитры</span> | Элитры — скин на элитры | Эпическая |
+| ![Робо-крылья](assets/items/428b054226db.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Робо-крылья <span class="nw-item-set">Необычные элитры</span> | Элитры — скин на элитры | Редкая |
+
+</div>
+
+## Элитры с отделкой
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Элитры с аметистовой отделкой](assets/items/b54bc0b9b27c.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Элитры с аметистовой отделкой <span class="nw-item-set">Элитры с отделкой</span> | Элитры — скин на элитры | Редкая |
+| ![Элитры с медной отделкой](assets/items/a014f3fcc0e8.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Элитры с медной отделкой <span class="nw-item-set">Элитры с отделкой</span> | Элитры — скин на элитры | Редкая |
+| ![Элитры с алмазной отделкой](assets/items/e3ff1a3dfe10.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Элитры с алмазной отделкой <span class="nw-item-set">Элитры с отделкой</span> | Элитры — скин на элитры | Редкая |
+| ![Элитры с изумрудной отделкой](assets/items/84d13bd8b05b.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Элитры с изумрудной отделкой <span class="nw-item-set">Элитры с отделкой</span> | Элитры — скин на элитры | Редкая |
+| ![Элитры с золотой отделкой](assets/items/e307e55ca6ca.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Элитры с золотой отделкой <span class="nw-item-set">Элитры с отделкой</span> | Элитры — скин на элитры | Редкая |
+| ![Элитры с железной отделкой](assets/items/acc3eb224fe8.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Элитры с железной отделкой <span class="nw-item-set">Элитры с отделкой</span> | Элитры — скин на элитры | Редкая |
+| ![Элитры с лазуритовой отделкой](assets/items/043d040c51a0.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Элитры с лазуритовой отделкой <span class="nw-item-set">Элитры с отделкой</span> | Элитры — скин на элитры | Редкая |
+| ![Элитры с незеритовой отделкой](assets/items/e8b4d3c2c59e.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Элитры с незеритовой отделкой <span class="nw-item-set">Элитры с отделкой</span> | Элитры — скин на элитры | Редкая |
+| ![Элитры с кварцевой отделкой](assets/items/b92b908ac811.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Элитры с кварцевой отделкой <span class="nw-item-set">Элитры с отделкой</span> | Элитры — скин на элитры | Редкая |
+| ![Элитры с редстоуновой отделкой](assets/items/4a44a0279106.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Элитры с редстоуновой отделкой <span class="nw-item-set">Элитры с отделкой</span> | Элитры — скин на элитры | Редкая |
+| ![Элитры со смоляной отделкой](assets/items/96f77763d991.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Элитры со смоляной отделкой <span class="nw-item-set">Элитры с отделкой</span> | Элитры — скин на элитры | Редкая |
+
+</div>
+
+## Небесные крылья
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Созвездие](assets/items/463c22f9d19d.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Созвездие <span class="nw-item-set">Небесные крылья</span> | Элитры — скин на элитры | Легендарная |
+| ![Горизонт](assets/items/69f94f0c362b.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Горизонт <span class="nw-item-set">Небесные крылья</span> | Элитры — скин на элитры | Редкая |
+| ![Предельная скорость](assets/items/8c86a9e4f32c.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Предельная скорость <span class="nw-item-set">Небесные крылья</span> | Элитры — скин на элитры | Редкая |
+| ![Снежные крылья](assets/items/8e3c455c681f.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Снежные крылья <span class="nw-item-set">Небесные крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Звёздные крылья](assets/items/0b804dd5890a.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Звёздные крылья <span class="nw-item-set">Небесные крылья</span> | Элитры — скин на элитры | Эпическая |
 
 </div>
