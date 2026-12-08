@@ -6,7 +6,7 @@ hide:
 
 # Все вещи гардероба
 
-В гардеробе **614 вещей**. Ниже — все наборы, внешний вид, подходящие предметы и редкость.
+В гардеробе **624 вещей**. Ниже — все наборы, внешний вид, подходящие предметы и редкость.
 
 Как надеть и получить вещи — на странице [«Гардероб»](wardrobe.md).
 
@@ -1284,5 +1284,42 @@ hide:
 | ![Дракончик](assets/items/b7443e47baf5.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Дракончик <span class="nw-item-set">Без набора</span> | Для рук: тотем | Легендарная |
 | ![Живое сердце](assets/items/83d77cb73de9.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Живое сердце <span class="nw-item-set">Без набора</span> | Для рук: тотем | Эпическая |
 | ![Новогодняя ёлочка](assets/items/06c75a65a44a.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Новогодняя ёлочка <span class="nw-item-set">Без набора</span> | Для рук: тотем | Эпическая |
+| ![Кирка инженера](assets/items/0e431904b160.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка инженера <span class="nw-item-set">Без набора</span> | Для рук: кирка | Эпическая |
+| ![Кирка Края](assets/items/e2d7b6575ccc.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка Края <span class="nw-item-set">Без набора</span> | Для рук: кирка | Легендарная |
+| ![Глубинная алмазная кирка](assets/items/fa8d706be036.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Глубинная алмазная кирка <span class="nw-item-set">Без набора</span> | Для рук: кирка | Легендарная |
+| ![Медовая кирка](assets/items/302d5a5e9a5e.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Медовая кирка <span class="nw-item-set">Без набора</span> | Для рук: кирка | Редкая |
+
+</div>
+
+## Медный мастер
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Кирка «Медный мастер»](assets/items/b5645caf5517.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка «Медный мастер» <span class="nw-item-set">Медный мастер</span> | Для рук: кирка | Эпическая |
+| ![Топор «Медный мастер»](assets/items/952f272b84d3.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Топор «Медный мастер» <span class="nw-item-set">Медный мастер</span> | Для рук: топор | Эпическая |
+
+</div>
+
+## Бастион
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Кирка бастиона](assets/items/cc19304d51c1.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка бастиона <span class="nw-item-set">Бастион</span> | Для рук: кирка | Легендарная |
+| ![Топор бастиона](assets/items/224f6c8a15b6.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Топор бастиона <span class="nw-item-set">Бастион</span> | Для рук: топор | Легендарная |
+
+</div>
+
+## Страж океана
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Кирка стража океана](assets/items/56d704b6e0c7.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка стража океана <span class="nw-item-set">Страж океана</span> | Для рук: кирка | Эпическая |
+| ![Топор стража океана](assets/items/3d4414b8988e.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Топор стража океана <span class="nw-item-set">Страж океана</span> | Для рук: топор | Эпическая |
 
 </div>
