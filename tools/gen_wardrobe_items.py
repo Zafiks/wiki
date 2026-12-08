@@ -15,7 +15,7 @@ from item_icons import Catalogue, DEFAULT_COSMETICS, DEFAULT_PACKS, IconIndex, W
 TARGETS = {
     "SWORD": "меч", "AXE": "топор", "PICKAXE": "кирка", "SHOVEL": "лопата", "HOE": "мотыга",
     "TRIDENT": "трезубец", "MACE": "булава", "BOW": "лук", "CROSSBOW": "арбалет", "SHIELD": "щит",
-    "FISHING_ROD": "удочка", "SPYGLASS": "подзорная труба", "LANTERN": "фонарь", "TOTEM": "тотем",
+    "FISHING_ROD": "удочка", "SPYGLASS": "подзорная труба", "LANTERN": "фонарь", "TORCH": "факел", "TOTEM": "тотем",
 }
 RARITIES = {"common": "Обычная", "rare": "Редкая", "epic": "Эпическая", "legendary": "Легендарная"}
 

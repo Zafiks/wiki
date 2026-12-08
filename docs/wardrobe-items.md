@@ -6,7 +6,7 @@ hide:
 
 # Все вещи гардероба
 
-В гардеробе **563 вещей**. Ниже — все наборы, внешний вид, подходящие предметы и редкость.
+В гардеробе **614 вещей**. Ниже — все наборы, внешний вид, подходящие предметы и редкость.
 
 Как надеть и получить вещи — на странице [«Гардероб»](wardrobe.md).
 
@@ -842,7 +842,7 @@ hide:
 | Вид | Название | Куда надевается | Редкость |
 |---|---|---|---|
 | ![Маска племени](assets/items/1148747cbf41.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Маска племени <span class="nw-item-set">Племя</span> | Шапка — на шлем | Редкая |
-| ![Факел с черепом](assets/items/c71993060a49.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Факел с черепом <span class="nw-item-set">Племя</span> | Для рук: torch, фонарь | Обычная |
+| ![Факел с черепом](assets/items/c71993060a49.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Факел с черепом <span class="nw-item-set">Племя</span> | Для рук: факел, фонарь | Обычная |
 | ![Алтарь племени](assets/items/fd5bc919e990.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Алтарь племени <span class="nw-item-set">Племя</span> | На спину / на нагрудник | Эпическая |
 
 </div>
@@ -1064,7 +1064,7 @@ hide:
 | ![Щупальца осьминога](assets/items/54b6d16cda55.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Щупальца осьминога <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
 | ![Крылья попугая](assets/items/1c04a56e8ab5.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья попугая <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
 | ![Паучьи крылья](assets/items/9dc329e3c2c4.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Паучьи крылья <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
-| ![Крылья эндермена](assets/items/e44254033de6.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья эндермена <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
+| ![Крылья эндермена](assets/items/e44254033de6.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья эндермена <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Легендарная |
 | ![Вороньи крылья](assets/items/57552974d5d1.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Вороньи крылья <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Эпическая |
 | ![Крылья серой вороны](assets/items/60cd4f5384ff.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья серой вороны <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Эпическая |
 | ![Поросячьи крылья](assets/items/cd555676116a.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Поросячьи крылья <span class="nw-item-set">Крылья существ</span> | Элитры — скин на элитры | Редкая |
@@ -1077,7 +1077,7 @@ hide:
 
 | Вид | Название | Куда надевается | Редкость |
 |---|---|---|---|
-| ![Крылья Эндер-дракона](assets/items/de1dd237aad4.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья Эндер-дракона <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
+| ![Крылья Эндер-дракона](assets/items/de1dd237aad4.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья Эндер-дракона <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Легендарная |
 | ![Крылья огненного дракона](assets/items/387da76104cd.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья огненного дракона <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
 | ![Крылья лесного дракона](assets/items/2b72a5331031.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Крылья лесного дракона <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
 | ![Синие драконьи крылья](assets/items/b0f457338b9d.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Синие драконьи крылья <span class="nw-item-set">Драконьи крылья</span> | Элитры — скин на элитры | Эпическая |
@@ -1122,7 +1122,7 @@ hide:
 
 | Вид | Название | Куда надевается | Редкость |
 |---|---|---|---|
-| ![Портал Края](assets/items/b02a4a6230ec.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Портал Края <span class="nw-item-set">Стихии</span> | Элитры — скин на элитры | Эпическая |
+| ![Портал Края](assets/items/b02a4a6230ec.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Портал Края <span class="nw-item-set">Стихии</span> | Элитры — скин на элитры | Легендарная |
 | ![Огненные крылья](assets/items/c2baee3b89cc.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Огненные крылья <span class="nw-item-set">Стихии</span> | Элитры — скин на элитры | Редкая |
 | ![Ледяные крылья](assets/items/0a821808c856.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Ледяные крылья <span class="nw-item-set">Стихии</span> | Элитры — скин на элитры | Редкая |
 | ![Цветущие крылья](assets/items/4257e9245da4.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Цветущие крылья <span class="nw-item-set">Стихии</span> | Элитры — скин на элитры | Редкая |
@@ -1179,5 +1179,110 @@ hide:
 | ![Предельная скорость](assets/items/8c86a9e4f32c.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Предельная скорость <span class="nw-item-set">Небесные крылья</span> | Элитры — скин на элитры | Редкая |
 | ![Снежные крылья](assets/items/8e3c455c681f.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Снежные крылья <span class="nw-item-set">Небесные крылья</span> | Элитры — скин на элитры | Эпическая |
 | ![Звёздные крылья](assets/items/0b804dd5890a.webp){ .nw-item-icon .nw-item-icon-pixel width="32" height="32" loading="lazy" decoding="async" } | Звёздные крылья <span class="nw-item-set">Небесные крылья</span> | Элитры — скин на элитры | Эпическая |
+
+</div>
+
+## Магмовое сердце
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Кирка «Магмовое сердце»](assets/items/9362ca7c87dd.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка «Магмовое сердце» <span class="nw-item-set">Магмовое сердце</span> | Для рук: кирка | Эпическая |
+| ![Топор «Магмовое сердце»](assets/items/88f286eac0db.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Топор «Магмовое сердце» <span class="nw-item-set">Магмовое сердце</span> | Для рук: топор | Эпическая |
+| ![Лопата «Магмовое сердце»](assets/items/72284a3265d4.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Лопата «Магмовое сердце» <span class="nw-item-set">Магмовое сердце</span> | Для рук: лопата | Эпическая |
+| ![Мотыга «Магмовое сердце»](assets/items/c4fdd47a8859.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Мотыга «Магмовое сердце» <span class="nw-item-set">Магмовое сердце</span> | Для рук: мотыга | Эпическая |
+| ![Фонарь с магмовым ядром](assets/items/af0295e62de7.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Фонарь с магмовым ядром <span class="nw-item-set">Магмовое сердце</span> | Для рук: фонарь | Эпическая |
+| ![Факел «Магмовая чаша»](assets/items/ca0bb141d904.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Факел «Магмовая чаша» <span class="nw-item-set">Магмовое сердце</span> | Для рук: факел | Редкая |
+| ![Магмовый дух](assets/items/4bd0ab1d42dd.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Магмовый дух <span class="nw-item-set">Магмовое сердце</span> | Для рук: тотем | Эпическая |
+
+</div>
+
+## Ледяной клык
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Кирка «Ледяной клык»](assets/items/ed89a3a83742.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка «Ледяной клык» <span class="nw-item-set">Ледяной клык</span> | Для рук: кирка | Эпическая |
+| ![Топор «Ледяной клык»](assets/items/eae4d36189a6.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Топор «Ледяной клык» <span class="nw-item-set">Ледяной клык</span> | Для рук: топор | Эпическая |
+| ![Лопата «Ледяной клык»](assets/items/6eeca3ffbf8e.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Лопата «Ледяной клык» <span class="nw-item-set">Ледяной клык</span> | Для рук: лопата | Эпическая |
+| ![Мотыга «Ледяной клык»](assets/items/e9670190d896.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Мотыга «Ледяной клык» <span class="nw-item-set">Ледяной клык</span> | Для рук: мотыга | Эпическая |
+| ![Ледяной фонарь](assets/items/0267b54887aa.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Ледяной фонарь <span class="nw-item-set">Ледяной клык</span> | Для рук: фонарь | Эпическая |
+| ![Факел ледяного пламени](assets/items/2744bc388fa8.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Факел ледяного пламени <span class="nw-item-set">Ледяной клык</span> | Для рук: факел | Редкая |
+| ![Пингвинёнок в шарфе](assets/items/7e4a9e0f0ffd.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Пингвинёнок в шарфе <span class="nw-item-set">Ледяной клык</span> | Для рук: тотем | Эпическая |
+
+</div>
+
+## Аметистовый рост
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Кирка «Аметистовый рост»](assets/items/7cf07c7df4f1.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка «Аметистовый рост» <span class="nw-item-set">Аметистовый рост</span> | Для рук: кирка | Эпическая |
+| ![Топор «Аметистовый рост»](assets/items/87d33385d3d4.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Топор «Аметистовый рост» <span class="nw-item-set">Аметистовый рост</span> | Для рук: топор | Эпическая |
+| ![Лопата «Аметистовый рост»](assets/items/768cedd8b203.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Лопата «Аметистовый рост» <span class="nw-item-set">Аметистовый рост</span> | Для рук: лопата | Эпическая |
+| ![Мотыга «Аметистовый рост»](assets/items/956034c05cd4.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Мотыга «Аметистовый рост» <span class="nw-item-set">Аметистовый рост</span> | Для рук: мотыга | Эпическая |
+| ![Аметистовый светоч](assets/items/6c2a341bf212.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Аметистовый светоч <span class="nw-item-set">Аметистовый рост</span> | Для рук: факел | Редкая |
+
+</div>
+
+## Звёздная ночь
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Кирка «Звёздная ночь»](assets/items/c9f8661f8517.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка «Звёздная ночь» <span class="nw-item-set">Звёздная ночь</span> | Для рук: кирка | Легендарная |
+| ![Топор «Звёздная ночь»](assets/items/56da60944668.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Топор «Звёздная ночь» <span class="nw-item-set">Звёздная ночь</span> | Для рук: топор | Легендарная |
+| ![Лопата «Звёздная ночь»](assets/items/e280ee49af29.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Лопата «Звёздная ночь» <span class="nw-item-set">Звёздная ночь</span> | Для рук: лопата | Легендарная |
+| ![Мотыга «Звёздная ночь»](assets/items/2105acfe17e7.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Мотыга «Звёздная ночь» <span class="nw-item-set">Звёздная ночь</span> | Для рук: мотыга | Легендарная |
+| ![Лунный фонарь](assets/items/a355b9e70477.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Лунный фонарь <span class="nw-item-set">Звёздная ночь</span> | Для рук: фонарь | Легендарная |
+| ![Факел «Звёздная ночь»](assets/items/15e47e89b55b.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Факел «Звёздная ночь» <span class="nw-item-set">Звёздная ночь</span> | Для рук: факел | Эпическая |
+| ![Лунный котёнок](assets/items/e06b2446d84c.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Лунный котёнок <span class="nw-item-set">Звёздная ночь</span> | Для рук: тотем | Легендарная |
+
+</div>
+
+## Карамельная зима
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Карамельная кирка](assets/items/fd02e3db4752.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Карамельная кирка <span class="nw-item-set">Карамельная зима</span> | Для рук: кирка | Редкая |
+| ![Карамельный топор](assets/items/61a542d2ebf3.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Карамельный топор <span class="nw-item-set">Карамельная зима</span> | Для рук: топор | Редкая |
+| ![Карамельная лопата](assets/items/4fa1cc11028f.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Карамельная лопата <span class="nw-item-set">Карамельная зима</span> | Для рук: лопата | Редкая |
+| ![Карамельная мотыга](assets/items/96f8d42da2f0.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Карамельная мотыга <span class="nw-item-set">Карамельная зима</span> | Для рук: мотыга | Редкая |
+| ![Пряничный домик](assets/items/f7c796f37f24.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Пряничный домик <span class="nw-item-set">Карамельная зима</span> | Для рук: фонарь | Эпическая |
+| ![Рождественская свеча](assets/items/c02fd30167d8.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Рождественская свеча <span class="nw-item-set">Карамельная зима</span> | Для рук: факел | Редкая |
+| ![Снеговичок](assets/items/dc92594ee56b.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Снеговичок <span class="nw-item-set">Карамельная зима</span> | Для рук: тотем | Эпическая |
+
+</div>
+
+## Без набора
+
+<div class="nw-filter-group" markdown>
+
+| Вид | Название | Куда надевается | Редкость |
+|---|---|---|---|
+| ![Кирка «Цветущая сакура»](assets/items/9bad6894debe.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка «Цветущая сакура» <span class="nw-item-set">Без набора</span> | Для рук: кирка | Редкая |
+| ![Кирка паровых дел мастера](assets/items/6981dbb71100.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка паровых дел мастера <span class="nw-item-set">Без набора</span> | Для рук: кирка | Редкая |
+| ![Костяная кирка](assets/items/0bb9128512de.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Костяная кирка <span class="nw-item-set">Без набора</span> | Для рук: кирка | Редкая |
+| ![Кирка «Сердце скалка»](assets/items/ec9a802af526.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка «Сердце скалка» <span class="nw-item-set">Без набора</span> | Для рук: кирка | Эпическая |
+| ![Кирка «Клык дракона»](assets/items/97eed592d984.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка «Клык дракона» <span class="nw-item-set">Без набора</span> | Для рук: кирка | Эпическая |
+| ![Кирка «Крылья феникса»](assets/items/4ec27afb306e.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка «Крылья феникса» <span class="nw-item-set">Без набора</span> | Для рук: кирка | Легендарная |
+| ![Кирка «Призма»](assets/items/f22955599283.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Кирка «Призма» <span class="nw-item-set">Без набора</span> | Для рук: кирка | Легендарная |
+| ![Банка со светлячками](assets/items/ddd16968f984.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Банка со светлячками <span class="nw-item-set">Без набора</span> | Для рук: фонарь | Эпическая |
+| ![Клетка с душой](assets/items/5c16e9a996c4.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Клетка с душой <span class="nw-item-set">Без набора</span> | Для рук: фонарь | Эпическая |
+| ![Фонарик сакуры](assets/items/6648d176a0b0.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Фонарик сакуры <span class="nw-item-set">Без набора</span> | Для рук: фонарь | Редкая |
+| ![Факел искателя](assets/items/5eef2a1d12ba.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Факел искателя <span class="nw-item-set">Без набора</span> | Для рук: факел | Редкая |
+| ![Факел драконьего огня](assets/items/2f148646ec7b.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Факел драконьего огня <span class="nw-item-set">Без набора</span> | Для рук: факел | Эпическая |
+| ![Птенец феникса](assets/items/2c415041b975.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Птенец феникса <span class="nw-item-set">Без набора</span> | Для рук: тотем | Легендарная |
+| ![Аксолотль-хранитель](assets/items/c8a04c7aefa0.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Аксолотль-хранитель <span class="nw-item-set">Без набора</span> | Для рук: тотем | Эпическая |
+| ![Мудрая сова](assets/items/f66d9fb149e8.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Мудрая сова <span class="nw-item-set">Без набора</span> | Для рук: тотем | Редкая |
+| ![Дракончик](assets/items/b7443e47baf5.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Дракончик <span class="nw-item-set">Без набора</span> | Для рук: тотем | Легендарная |
+| ![Живое сердце](assets/items/83d77cb73de9.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Живое сердце <span class="nw-item-set">Без набора</span> | Для рук: тотем | Эпическая |
+| ![Новогодняя ёлочка](assets/items/06c75a65a44a.webp){ .nw-item-icon width="32" height="32" loading="lazy" decoding="async" } | Новогодняя ёлочка <span class="nw-item-set">Без набора</span> | Для рук: тотем | Эпическая |
 
 </div>
