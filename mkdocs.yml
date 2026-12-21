@@ -82,6 +82,7 @@ nav:
       - Команды: commands.md
       - Вопросы и ответы: faq.md
   - Игра:
+      - Задания дня: daily.md
       - Чат и общение: chat.md
       - Приваты и защита: privat.md
       - Обереги: wards.md
