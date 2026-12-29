@@ -5,9 +5,8 @@
 
 | Мод | Зачем |
 |---|---|
-| [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) | Голосовой чат по близости, [голосовые сообщения](chat.md#голосовые-сообщения), музыка с [пластинок](creativity.md#своя-музыка-на-пластинке), голоса квестовых NPC. **Самый полезный.** |
+| [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) | Голосовой чат по близости, голосовые сообщения, музыка с [пластинок](creativity.md#своя-музыка-на-пластинке), голоса квестовых NPC. **Самый полезный.** |
 | [Emotecraft](https://modrinth.com/mod/emotecraft) | Эмоции и танцы — их видят другие игроки с модом. |
-| <span id="rprenames"></span>[RPRenames](https://modrinth.com/mod/rprenames) | Показывает в наковальне все [названия из ресурс-пака](renames.md) — не нужно вводить вручную. |
 | [PatPat](https://modrinth.com/mod/patpat) | Гладить игроков и мобов. |
 | [Female Gender Mod](https://modrinth.com/mod/female-gender) | Женская модель персонажа. |
 | [Dream Displays](https://modrinth.com/mods?q=dream+displays) | Видео на экранах в мире. Без мода экраны просто не видно. |
